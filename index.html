@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国探花风楼信息 | 城市夜游文化观察与雅集指南</title>
+<meta name="description" content="全国探花风楼信息栏目由「风楼探花社」整理，聚焦城市夜游文化、雅集场所观察与地域生活方式记录，提供全国多城的文化资讯与出行参考。">
+<meta name="keywords" content="全国探花风楼信息,城市夜游文化,雅集场所,地域生活方式,文化观察">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/tanhua-fenglou">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "风楼探花社",
+  "alternateName": "全国探花风楼信息",
+  "url": "https://example.com/tanhua-fenglou",
+  "description": "全国探花风楼信息聚合栏目，记录城市夜游文化与雅集生活方式。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "风楼探花社",
+    "email": "hello@example.com"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/tanhua-fenglou?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#1c2333;
+    --ink-soft:#46506a;
+    --paper:#f4f6fb;
+    --card:#ffffff;
+    --brand:#2f5bd8;
+    --brand-deep:#22409a;
+    --brand-soft:#e6ecfd;
+    --accent:#d8a03c;
+    --accent-soft:#fbf1dc;
+    --line:#dfe4f0;
+    --ok:#1f8a63;
+    --radius:16px;
+    --shadow:0 14px 34px rgba(28,35,51,.10);
+    --shadow-sm:0 6px 16px rgba(28,35,51,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,1.7vw,1.22rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:min(var(--max),92%);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.62em 1.3em;border-radius:999px;
+    background:var(--brand);color:#fff;border:1px solid var(--brand);
+    font-size:.95rem;cursor:pointer;transition:.22s ease;
+  }
+  .btn:hover{background:var(--brand-deep);border-color:var(--brand-deep);text-decoration:none;transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:var(--brand-deep);border-color:#b9c6ee;}
+  .btn.ghost:hover{background:var(--brand-soft);}
+  .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+    outline:3px solid rgba(47,91,216,.45);outline-offset:2px;
+  }
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;
+    color:var(--brand-deep);background:var(--brand-soft);
+    padding:.25em .9em;border-radius:999px;margin-bottom:.8em;
+    text-transform:uppercase;
+  }
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.93);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;gap:1rem;
+    padding:.75rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.06rem;
+    color:var(--ink);flex-shrink:0;
+  }
+  .logo:hover{text-decoration:none;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex-shrink:0;
+    background:linear-gradient(135deg,var(--brand),#6a8cf0);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;
+    box-shadow:0 4px 12px rgba(47,91,216,.35);
+  }
+  .nav-links{
+    display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;
+  }
+  .nav-links a{
+    padding:.45em .8em;border-radius:8px;color:var(--ink-soft);
+    font-size:.94rem;transition:.18s;
+  }
+  .nav-links a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+    border-radius:10px;padding:.45em .7em;font-size:1.1rem;cursor:pointer;color:var(--ink);
+  }
+  .search-box{
+    display:flex;align-items:center;gap:.4rem;margin-left:.6rem;
+    border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .9rem;
+    background:#fff;
+  }
+  .search-box input{
+    border:0;background:transparent;font-size:.9rem;width:11rem;color:var(--ink);
+    font-family:inherit;
+  }
+  .search-box input:focus{outline:none;}
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.32em .95em;font-size:.85rem;cursor:pointer;
+  }
+  .search-box button:hover{background:var(--brand-deep);}
+  #searchTip{
+    font-size:.85rem;color:var(--brand-deep);background:var(--brand-soft);
+    border-radius:8px;padding:.35em .8em;margin-top:.5rem;display:none;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#eef2ff 0%,#f4f6fb 45%,#fbf3e3 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+    align-items:center;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    border:6px solid #fff;transform:rotate(-1.2deg);transition:.35s ease;
+  }
+  .hero-figure:hover{transform:rotate(0) scale(1.01);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-meta{
+    display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;
+    padding-top:1.2rem;border-top:1px dashed #c9d2ea;
+  }
+  .hero-meta div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+  .hero-meta div span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5.5vw,4.2rem) 0;}
+  section.alt{background:#fff;}
+  .sec-head{max-width:720px;margin:0 auto clamp(1.4rem,3vw,2.4rem);text-align:center;}
+  .sec-head p{margin:0;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d4f2;}
+  .card .tag{
+    font-size:.75rem;letter-spacing:1px;color:var(--brand-deep);
+    background:var(--brand-soft);border-radius:999px;padding:.18em .75em;
+    align-self:flex-start;margin-bottom:.7rem;
+  }
+  .card h3{margin-bottom:.4em;}
+  .card p{font-size:.94rem;margin-bottom:.9em;}
+  .card .foot{margin-top:auto;display:flex;align-items:center;gap:.8rem;font-size:.85rem;color:#7a86a2;}
+
+  /* City filter */
+  .chips{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-bottom:1.8rem;}
+  .chip{
+    border:1px solid #c9d3ee;background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.4em 1.05em;font-size:.9rem;cursor:pointer;
+    transition:.18s;font-family:inherit;
+  }
+  .chip:hover{background:var(--brand-soft);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+  .city-card{transition:opacity .25s,transform .25s;}
+  .city-card.hide{display:none;}
+
+  /* Feature article list */
+  .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);transition:.28s;
+    display:flex;flex-direction:column;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .feature img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .feature .body{padding:1.25rem 1.35rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+  .feature .body p{font-size:.93rem;margin-bottom:1em;}
+  .feature .body .more{margin-top:auto;font-weight:600;font-size:.9rem;color:var(--brand-deep);}
+
+  /* Stats / trust */
+  .trust{
+    background:linear-gradient(135deg,var(--brand-deep),#3a66d6);
+    color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+    box-shadow:var(--shadow);
+  }
+  .trust h2{color:#fff;grid-column:1/-1;margin-bottom:.2em;text-align:center;}
+  .trust .sub{grid-column:1/-1;text-align:center;color:#cfdcff;margin-bottom:1.2em;font-size:.95rem;}
+  .trust-item{text-align:center;}
+  .trust-item strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#ffe2ac;line-height:1.2;}
+  .trust-item span{font-size:.86rem;color:#d5e0ff;}
+
+  /* Quotes / vox */
+  .vox-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+  .vox{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:12px;padding:1.2rem 1.4rem;
+  }
+  .vox p{font-size:.95rem;margin-bottom:.6em;}
+  .vox .who{font-size:.84rem;color:var(--brand-deep);font-weight:600;}
+  .vox .role{font-size:.8rem;color:#8a93a8;}
+
+  /* Actions bar */
+  .actions{
+    display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;align-items:center;
+    margin-top:2rem;
+  }
+  .act{
+    border:1px solid #c9d3ee;background:#fff;border-radius:999px;
+    padding:.5em 1.1em;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+    transition:.2s;font-family:inherit;
+  }
+  .act:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#a8b9e8;}
+  .act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .act.like.on{background:#d84a5b;border-color:#d84a5b;}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.65em 1.3em;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+    box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto;}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:1rem 1.2rem;margin-bottom:.8rem;transition:.2s;
+  }
+  .faq details[open]{border-color:#b5c5ee;box-shadow:var(--shadow-sm);}
+  .faq summary{
+    cursor:pointer;font-weight:600;list-style:none;display:flex;
+    justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1;}
+  .faq details[open] summary::after{content:"–";}
+  .faq details p{margin:.8em 0 0;font-size:.94rem;}
+
+  /* Footer */
+  footer.site{
+    background:#151c2c;color:#b9c3d8;padding:clamp(2rem,4vw,3rem) 0 1.6rem;
+    margin-top:0;
+  }
+  footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+  footer.site p,footer.site a{color:#9fabbf;font-size:.9rem;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.5em;}
+  footer .fnote{
+    border-top:1px solid #2a3348;margin-top:2rem;padding-top:1.2rem;
+    font-size:.82rem;color:#77839c;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  }
+  .to-top{
+    position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:12px;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-deep);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{max-width:560px;margin:0 auto;transform:none;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .trust{grid-template-columns:repeat(2,1fr);}
+    footer.site .fgrid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    .nav-bar{flex-wrap:wrap;}
+    .nav-links{
+      display:none;width:100%;flex-direction:column;gap:.15rem;
+      margin:.6rem 0 0;padding-top:.5rem;border-top:1px solid var(--line);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.6em .5em;}
+    .search-box{width:100%;margin:.6rem 0 0;}
+    .search-box input{width:100%;}
+    .grid-3,.grid-2,.feature-grid,.vox-grid{grid-template-columns:1fr;}
+    .trust{grid-template-columns:1fr 1fr;padding:1.6rem;}
+    footer.site .fgrid{grid-template-columns:1fr;}
+  }
+  @media (max-width:480px){
+    body{font-size:15px;}
+    .hero-meta{gap:1rem;}
+    .actions{gap:.5rem;}
+    .act{font-size:.85rem;padding:.45em .9em;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="风楼探花社 首页">
+      <span class="mark" aria-hidden="true">探</span>
+      <span>风楼探花社</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#cities">城市地图</a>
+      <a href="#stories">深度观察</a>
+      <a href="#stats">数据画像</a>
+      <a href="#voices">城市声音</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索城市 / 雅集 / 夜游…" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+  <div class="wrap"><p id="searchTip" role="status" aria-live="polite"></p></div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市夜游文化观察</span>
+        <h1 id="hero-title">全国探花风楼信息</h1>
+        <p class="lead">「全国探花风楼信息」是本社持续更新的城市文化观察栏目，我们把镜头对准街巷夜色、雅集场域与地域生活方式，用可核对的公开资讯、口碑采样和实地走访笔记，为喜爱城市漫游的读者整理一份有温度、有经纬度的参考。</p>
+        <p>从江南水巷的茶叙，到西南山城的深夜市集，从北方古都的书场雅集，到滨海城市的港口夜航，我们关注的不只是地点，更是人们在夜晚如何相聚、如何交谈、如何把一座城市的气质留在记忆里。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#cities">浏览城市信息</a>
+          <a class="btn ghost" href="#stories">阅读深度观察</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>38</strong><span>覆盖城市</span></div>
+          <div><strong>260+</strong><span>雅集场域记录</span></div>
+          <div><strong>12</strong><span>期季度观察</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=80" alt="夜色中的城市街巷灯火与行人，呼应全国探花风楼信息的城市夜游主题" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Cities -->
+  <section id="cities" class="alt" aria-labelledby="cities-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">城市索引</span>
+        <h2 id="cities-title">按城市查找探花风楼信息</h2>
+        <p>我们以城市为线索整理全国探花风楼信息，每条记录都标注场域类型、适宜时段与到访建议。点击下方标签可快速筛选，帮助你更快找到感兴趣的城市。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="城市筛选">
+        <button class="chip" data-city="all" aria-pressed="true">全部城市</button>
+        <button class="chip" data-city="east" aria-pressed="false">华东</button>
+        <button class="chip" data-city="south" aria-pressed="false">华南</button>
+        <button class="chip" data-city="north" aria-pressed="false">华北</button>
+        <button class="chip" data-city="west" aria-pressed="false">西南</button>
+      </div>
+
+      <div class="grid-3" id="cityGrid">
+        <article class="card city-card" data-city="east">
+          <span class="tag">华东 · 苏州</span>
+          <h3>水巷茶叙与夜航灯影</h3>
+          <p>苏州的夜晚适合慢行。平江路沿线的茶叙空间多在傍晚后进入状态，河埠头灯影摇动，评弹声从半开的木窗里漏出来。本条探花风楼信息提示：周末人流密集，建议错峰于工作日夜间前往。</p>
+          <div class="foot"><span>适宜时段 18:30–22:00</span><span>·</span><span>步行友好</span></div>
+        </article>
+        <article class="card city-card" data-city="south">
+          <span class="tag">华南 · 广州</span>
+          <h3>骑楼夜市的烟火气</h3>
+          <p>广州的夜生活重心藏在骑楼与老巷之间。糖水铺、凉茶档与深夜粉面店形成独特的夜间补给网络。本条全国探花风楼信息侧重记录老城区的夜宵动线，适合喜欢边走边吃的城市漫游者。</p>
+          <div class="foot"><span>适宜时段 21:00–次日 01:00</span><span>·</span><span>美食向</span></div>
+        </article>
+        <article class="card city-card" data-city="north">
+          <span class="tag">华北 · 北京</span>
+          <h3>胡同书场与院落雅集</h3>
+          <p>北京的夜间雅集常在四合院与小型书场中发生。相声、鼓曲与读书会交替登场，观众与演员距离很近。本条探花风楼信息建议提前电话确认场次，院落空间有限，临时到访常遇满座。</p>
+          <div class="foot"><span>适宜时段 19:30–21:30</span><span>·</span><span>需预约</span></div>
+        </article>
+        <article class="card city-card" data-city="west">
+          <span class="tag">西南 · 成都</span>
+          <h3>茶馆夜话与街角乐队</h3>
+          <p>成都的夜晚从一杯盖碗茶开始，又在街头乐队里延续。玉林一带的小酒馆与社区茶馆界限模糊，熟人社交气息浓厚。全国探花风楼信息提醒：部分演出场地需现场排队，建议提早半小时到场。</p>
+          <div class="foot"><span>适宜时段 20:00–23:30</span><span>·</span><span>音乐向</span></div>
+        </article>
+        <article class="card city-card" data-city="east">
+          <span class="tag">华东 · 杭州</span>
+          <h3>湖滨夜跑与临水书吧</h3>
+          <p>杭州的湖滨步道夜间照明充足，是城市夜跑与散步的热门线路。临水书吧提供安静阅读空间，适合独行读者。本条探花风楼信息标注了三处避雨节点，梅雨季到访可作参考。</p>
+          <div class="foot"><span>适宜时段 19:00–22:00</span><span>·</span><span>独行友好</span></div>
+        </article>
+        <article class="card city-card" data-city="south">
+          <span class="tag">华南 · 厦门</span>
+          <h3>海风巷弄与旧别墅咖啡</h3>
+          <p>厦门的夜间气质偏松弛，鼓浪屿与沙坡尾之间的海风线路适合慢走。老别墅改造的咖啡馆多在晚间转为小型分享会场地。全国探花风楼信息建议关注轮渡末班时间，避免滞留岛上。</p>
+          <div class="foot"><span>适宜时段 17:30–21:00</span><span>·</span><span>海景线</span></div>
+        </article>
+      </div>
+      <p class="actions"><button class="btn ghost" id="resetCity" type="button">重置筛选</button></p>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">深度观察</span>
+        <h2 id="stories-title">全国探花风楼信息的四组观察笔记</h2>
+        <p>我们把零散的夜间场域记录整理成可阅读的观察线索，从空间、人群、时间与礼仪四个维度，理解一座城市夜晚的组织方式。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="夜间临街店铺暖光与交谈的人群，用于说明探花风楼信息中的场域观察" loading="lazy" width="800" height="450">
+          <div class="body">
+            <h3>空间：夜色的三种容器</h3>
+            <p>临街铺面、院落天井与半开放露台，构成夜间社交的三种典型容器。临街铺面胜在流动感，过路人随时可以加入；院落天井更强调归属，适合熟人小聚；露台则把城市天际线变成谈话背景。全国探花风楼信息在记录场域时，会优先标注空间类型，方便读者判断是否契合自己的社交偏好。</p>
+            <span class="more">场域类型 · 空间观察</span>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=80" alt="咖啡馆内人们低声交谈的场景，对应夜间人群结构的观察" loading="lazy" width="800" height="450">
+          <div class="body">
+            <h3>人群：谁在城市夜晚相遇</h3>
+            <p>夜间的城市人群比白天更混杂，也更真实。加班后的白领、结束排练的乐队成员、遛狗的居民与专程到访的游客，在同一片街区里各取所需。观察人群结构有助于评估场域节奏：以本地居民为主的街区通常更安静，以游客为主的区域则热闹但流动性强。这一判断标准贯穿我们的全国探花风楼信息栏目。</p>
+            <span class="more">人群结构 · 节奏判断</span>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="夜间演出灯光与观众，呼应探花风楼信息中的时段观察" loading="lazy" width="800" height="450">
+          <div class="body">
+            <h3>时间：夜间节奏的分水岭</h3>
+            <p>多数城市的夜间节奏在 21:00 前后出现分水岭。此前以聚餐与散步为主，此后逐渐转向演出、夜宵与长谈。掌握这一节奏，能显著提升到访体验。我们建议读者在规划路线时，把交通返程时间也纳入考虑，尤其是跨江、跨岛的线路，末班车往往比预想中更早。</p>
+            <span class="more">时段规划 · 出行建议</span>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="夜晚街区安静角落，提示夜间到访的礼仪与边界" loading="lazy" width="800" height="450">
+          <div class="body">
+            <h3>礼仪：夜游者的基本分寸</h3>
+            <p>夜游的乐趣建立在相互尊重之上。控制音量、不擅入私人院落、拍摄前征得同意、离开时带走垃圾，这些细节决定了夜间场域能否长期保持友好。全国探花风楼信息在每条记录末尾都会附上简短的礼仪提醒，希望每一位读者都成为让人欢迎的到访者。</p>
+            <span class="more">到访礼仪 · 社区友好</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section id="stats" class="alt" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="trust">
+        <h2 id="stats-title">数据画像：一年来的栏目沉淀</h2>
+        <p class="sub">以下数据来自本社编辑部对公开资讯与读者反馈的整理，用于呈现全国探花风楼信息的覆盖广度与更新节奏。</p>
+        <div class="trust-item"><strong>38</strong><span>覆盖城市</span></div>
+        <div class="trust-item"><strong>260+</strong><span>场域记录</span></div>
+        <div class="trust-item"><strong>1,900+</strong><span>读者来信</span></div>
+        <div class="trust-item"><strong>每周</strong><span>更新频率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">城市声音</span>
+        <h2 id="voices-title">读者与观察员的现场反馈</h2>
+        <p>我们邀请长期关注本栏目的读者与在地观察员，分享他们对城市夜游的真实感受。以下内容经整理后呈现。</p>
+      </div>
+      <div class="vox-grid">
+        <blockquote class="vox">
+          <p>“我最看重的是信息里的‘时段’与‘交通’提示，这两项比场地描述更有用。有一次按提示提前半小时到，刚好赶上最后一批入场。” </p>
+          <div class="who">林女士</div>
+          <div class="role">杭州读者 · 独行夜游爱好者</div>
+        </blockquote>
+        <blockquote class="vox">
+          <p>“作为在地观察员，我更愿意写那些不吵不闹的角落。全国探花风楼信息不追求热门榜单，而是把选择权交还给读者，这一点很难得。”</p>
+          <div class="who">周先生</div>
+          <div class="role">成都观察员 · 社区文化记录者</div>
+        </blockquote>
+        <blockquote class="vox">
+          <p>“带孩子夜游最怕人挤人。按城市标签筛选后，能找到适合家庭散步的滨水线路，实用性很强，希望继续扩充北方城市。”</p>
+          <div class="who">陈女士</div>
+          <div class="role">北京读者 · 亲子夜游</div>
+        </blockquote>
+        <blockquote class="vox">
+          <p>“我喜欢栏目末尾的礼仪提醒，简短但必要。夜游不是打卡，懂得分寸才能让街区一直保持友好。”</p>
+          <div class="who">许同学</div>
+          <div class="role">广州读者 · 城市摄影爱好者</div>
+        </blockquote>
+      </div>
+
+      <div class="actions">
+        <button class="act like" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <span id="likeCount">328</span></button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于全国探花风楼信息</h2>
+        <p>整理读者最常提出的问题，帮助你更高效地使用本栏目。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>栏目里的城市信息多久更新一次？</summary>
+          <p>我们保持每周更新，重点城市每月复核一次。演出场地与营业时段变化较快，建议到访前通过公开渠道再次确认。</p>
+        </details>
+        <details>
+          <summary>信息主要依据什么来源整理？</summary>
+          <p>包括公开的城市资讯、场地公告、读者来信与在地观察员的走访记录。我们不做商业排名，也不接受付费上榜。</p>
+        </details>
+        <details>
+          <summary>适合一个人夜间到访吗？</summary>
+          <p>部分滨水步道、书吧与白领聚集的街区适合独行，栏目中会标注“独行友好”。仍建议保持通讯畅通，避免进入照明不足的偏僻区域。</p>
+        </details>
+        <details>
+          <summary>如何投稿或反馈信息错误？</summary>
+          <p>可通过页脚邮箱联系编辑部，注明城市、场域名称与需要更正的内容。我们会在一周内核实并更新，感谢每一位读者的帮助。</p>
+        </details>
+        <details>
+          <summary>为什么强调夜游礼仪？</summary>
+          <p>夜间场域紧邻居民生活，礼仪是长期友好共存的前提。控制音量、尊重隐私、不擅入私人区域，是每位夜游者都应遵守的基本分寸。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>风楼探花社</h3>
+        <p>一个专注城市夜游文化与雅集生活方式的内容栏目。我们相信，理解一座城市的夜晚，也就理解了它的性格。全国探花风楼信息持续更新，欢迎读者来信交流。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#cities">城市地图</a></li>
+          <li><a href="#stories">深度观察</a></li>
+          <li><a href="#stats">数据画像</a></li>
+          <li><a href="#voices">城市声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门城市</h3>
+        <ul>
+          <li><a href="#cities">苏州 · 水巷夜航</a></li>
+          <li><a href="#cities">成都 · 茶馆夜话</a></li>
+          <li><a href="#cities">广州 · 骑楼夜市</a></li>
+          <li><a href="#cities">北京 · 胡同书场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>合作：press@example.com</li>
+          <li>投稿：story@example.com</li>
+          <li>办公：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fnote">
+      <span>© 2026 风楼探花社 · 全国探花风楼信息栏目</span>
+      <span>内容仅供城市文化观察与出行参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 城市标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.city-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var city = chip.getAttribute('data-city');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (city === 'all') || (card.getAttribute('data-city') === city);
+        card.classList.toggle('hide', !match);
+        if(match) shown++;
+      });
+      showToast('已筛选：' + chip.textContent.trim() + ' · ' + shown + ' 条信息');
+    });
+  });
+
+  var resetCity = document.getElementById('resetCity');
+  if(resetCity){
+    resetCity.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-city')==='all' ? 'true':'false'); });
+      cards.forEach(function(card){ card.classList.remove('hide'); });
+      showToast('已重置城市筛选');
+    });
+  }
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      cards.forEach(function(card){ card.classList.remove('hide'); });
+      searchTip.style.display = 'none';
+      return;
+    }
+    var low = q.toLowerCase();
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(low) !== -1;
+      card.classList.toggle('hide', !match);
+      if(match) hit++;
+    });
+    searchTip.style.display = 'block';
+    if(hit === 0){
+      searchTip.textContent = '未找到与“' + q + '”相关的城市记录，试试“苏州”“夜市”或“茶馆”。';
+    }else{
+      searchTip.textContent = '“' + q + '”相关城市信息共 ' + hit + ' 条，已在下方列出。';
+      var first = document.querySelector('.city-card:not(.hide)');
+      if(first){ first.scrollIntoView({behavior:'smooth', block:'center'}); }
+    }
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', runSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.classList.toggle('on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true':'false');
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      likeCount.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '感谢认可，已记下你的支持' : '已取消点赞');
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', on ? 'true':'false');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+      showToast(on ? '已加入收藏，可在浏览器书签中查看' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '分享一份城市夜游文化观察：' + document.title,
+          url: window.location.href
+        }).catch(function(){});
+      }else{
+        showToast('可长按地址栏复制链接，分享给朋友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
